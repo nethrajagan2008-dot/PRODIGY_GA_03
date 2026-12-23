@@ -1,0 +1,70 @@
+﻿=== Run 1 (Order 1, Length 25) ===
+Input text:
+Artificial intelligence learns patterns from data and generates new content. Good models learn structure from clean data and produce useful predictions. Data quality shapes every model output and every generated sentence.
+
+================================
+     MARKOV TEXT GENERATOR
+================================
+
+Enter your sample text:
+
+Enter Markov order (1 or 2): Enter number of words to generate: 
+Markov Chain Model Created Successfully!
+
+Word Transition Probabilities:
+
+ Artificial
+intelligence : 1.0
+
+ intelligence
+learns : 1.0
+
+ learns
+patterns : 1.0
+
+ patterns
+from : 1.0
+
+ from
+data : 0.5
+clean : 0.5
+
+================================
+       GENERATED TEXT
+================================
+produce useful predictions. Data quality shapes every model output and every generated sentence.
+
+=== Run 2 (Order 2, Length 25) ===
+Input text:
+Artificial intelligence learns patterns from data and generates new content. Good models learn structure from clean data and produce useful predictions. Data quality shapes every model output and every generated sentence.
+
+================================
+     MARKOV TEXT GENERATOR
+================================
+
+Enter your sample text:
+
+Enter Markov order (1 or 2): Enter number of words to generate: 
+Markov Chain Model Created Successfully!
+
+Word Transition Probabilities:
+
+ Artificial intelligence
+learns : 1.0
+
+ intelligence learns
+patterns : 1.0
+
+ learns patterns
+from : 1.0
+
+ patterns from
+data : 1.0
+
+ from data
+and : 1.0
+
+================================
+       GENERATED TEXT
+================================
+structure from clean data and generates new content. Good models learn structure from clean data and produce useful predictions. Data quality shapes every model output and every
